@@ -110,11 +110,11 @@ Output types in this set:
 - **Approval card**: the agent returns this, not only advice about it. 15 tasks expect it.
 - **Ad creative set**: the agent returns this, not only advice about it. 3 tasks expect it.
 - **Answer with the numbers**: the agent returns this, not only advice about it. 3 tasks expect it.
-- **Forecast**: the agent returns this, not only advice about it. 1 tasks expect it.
+- **Forecast**: the agent returns this, not only advice about it. 1 task expects it.
 - **Finished video ads**: the agent returns this, not only advice about it. 2 tasks expect it.
 - **Published page**: the agent returns this, not only advice about it. 3 tasks expect it.
 - **Running autopilot**: the agent returns this, not only advice about it. 2 tasks expect it.
-- **Report**: the agent returns this, not only advice about it. 1 tasks expect it.
+- **Report**: the agent returns this, not only advice about it. 1 task expects it.
 
 The framework asks six questions of any agent:
 
