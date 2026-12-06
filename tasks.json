@@ -1,0 +1,212 @@
+[
+  {
+    "slug": "meta-audit",
+    "group": "meta-ads",
+    "title": "Find the wasted Meta spend",
+    "prompt": "Audit my Meta account and tell me where I’m wasting money.",
+    "output": "Approval card"
+  },
+  {
+    "slug": "meta-lead-campaign",
+    "group": "meta-ads",
+    "title": "Launch a lead-gen campaign",
+    "prompt": "Launch a Meta lead-gen campaign for our spring offer at $50 a day.",
+    "output": "Approval card"
+  },
+  {
+    "slug": "meta-lookalike",
+    "group": "meta-ads",
+    "title": "Test a lookalike audience",
+    "prompt": "Build a lookalike from our customer list and test it against our best ad set.",
+    "output": "Approval card"
+  },
+  {
+    "slug": "meta-creative-refresh",
+    "group": "meta-ads",
+    "title": "Refresh fatigued creative",
+    "prompt": "My Meta ads are getting tired. Refresh the creative.",
+    "output": "Ad creative set"
+  },
+  {
+    "slug": "meta-pixel-health",
+    "group": "meta-ads",
+    "title": "Check the pixel and CAPI",
+    "prompt": "Is my Meta pixel actually tracking purchases?",
+    "output": "Answer with the numbers"
+  },
+  {
+    "slug": "google-search-terms",
+    "group": "google-ads",
+    "title": "Cut search terms that burn budget",
+    "prompt": "Find the search terms burning our budget and add negatives.",
+    "output": "Approval card"
+  },
+  {
+    "slug": "google-search-campaign",
+    "group": "google-ads",
+    "title": "Build a Search campaign from scratch",
+    "prompt": "Set up a Google Search campaign for emergency plumbing in Austin.",
+    "output": "Approval card"
+  },
+  {
+    "slug": "google-shopping-pmax",
+    "group": "google-ads",
+    "title": "Fix Merchant Center and run PMax",
+    "prompt": "Half my products are disapproved. Fix the feed and get Performance Max going.",
+    "output": "Approval card"
+  },
+  {
+    "slug": "google-budget-shift",
+    "group": "google-ads",
+    "title": "Move budget to what hits target",
+    "prompt": "Move budget to the campaigns hitting our $40 CPA.",
+    "output": "Approval card"
+  },
+  {
+    "slug": "google-conversions",
+    "group": "google-ads",
+    "title": "Audit conversion tracking",
+    "prompt": "Are our Google Ads conversions set up right? The numbers don’t match GA4.",
+    "output": "Approval card"
+  },
+  {
+    "slug": "linkedin-forecast",
+    "group": "more-channels",
+    "title": "Size a LinkedIn audience",
+    "prompt": "How many CFOs at SaaS companies can I reach on LinkedIn, and what would a lead cost?",
+    "output": "Forecast"
+  },
+  {
+    "slug": "linkedin-abm",
+    "group": "more-channels",
+    "title": "Run ABM on target accounts",
+    "prompt": "Launch a LinkedIn campaign to these 200 target accounts with a lead form.",
+    "output": "Approval card"
+  },
+  {
+    "slug": "tiktok-launch",
+    "group": "more-channels",
+    "title": "Launch on TikTok",
+    "prompt": "Launch our first TikTok campaign with this week’s videos.",
+    "output": "Approval card"
+  },
+  {
+    "slug": "reddit-launch",
+    "group": "more-channels",
+    "title": "Reach buyers on Reddit",
+    "prompt": "Get us in front of small business owners on Reddit.",
+    "output": "Approval card"
+  },
+  {
+    "slug": "microsoft-expand",
+    "group": "more-channels",
+    "title": "Bring Google winners to Microsoft",
+    "prompt": "Rebuild our best Google Search campaigns in Microsoft Ads.",
+    "output": "Approval card"
+  },
+  {
+    "slug": "director-weekly-video",
+    "group": "creative-video",
+    "title": "Fresh video ads every week",
+    "prompt": "I need new video ads every week and I don’t want to write prompts.",
+    "output": "Finished video ads"
+  },
+  {
+    "slug": "director-launch-video",
+    "group": "creative-video",
+    "title": "A video ad for a launch",
+    "prompt": "Make video ads for our new product launch.",
+    "output": "Finished video ads"
+  },
+  {
+    "slug": "brand-image-ads",
+    "group": "creative-video",
+    "title": "Static ads in your brand",
+    "prompt": "Make five Instagram ads for our summer sale.",
+    "output": "Ad creative set"
+  },
+  {
+    "slug": "search-ad-copy",
+    "group": "creative-video",
+    "title": "Search ad copy that fits",
+    "prompt": "Write responsive search ad headlines for our new landing page.",
+    "output": "Approval card"
+  },
+  {
+    "slug": "competitor-creative",
+    "group": "creative-video",
+    "title": "Beat what competitors run",
+    "prompt": "Show me what my top three competitors are running and make better versions.",
+    "output": "Ad creative set"
+  },
+  {
+    "slug": "seo-blog-post",
+    "group": "seo-ai-visibility",
+    "title": "A blog post that ranks",
+    "prompt": "Write and publish a post that ranks for “best CRM for dentists”.",
+    "output": "Published page"
+  },
+  {
+    "slug": "seo-page-fix",
+    "group": "seo-ai-visibility",
+    "title": "Fix a page’s on-page SEO",
+    "prompt": "Audit our pricing page and fix the SEO.",
+    "output": "Published page"
+  },
+  {
+    "slug": "ai-visibility",
+    "group": "seo-ai-visibility",
+    "title": "Get recommended by ChatGPT",
+    "prompt": "Why doesn’t ChatGPT recommend us, and what do we do about it?",
+    "output": "Published page"
+  },
+  {
+    "slug": "shopify-product-seo",
+    "group": "seo-ai-visibility",
+    "title": "Product SEO across a store",
+    "prompt": "Rewrite the SEO titles and descriptions for all our Shopify products.",
+    "output": "Approval card"
+  },
+  {
+    "slug": "weekly-report",
+    "group": "reporting-research",
+    "title": "A Monday report across channels",
+    "prompt": "Send me a report across Google, Meta and LinkedIn every Monday.",
+    "output": "Running autopilot"
+  },
+  {
+    "slug": "diagnose-drop",
+    "group": "reporting-research",
+    "title": "Diagnose a drop",
+    "prompt": "Why did our leads drop last week?",
+    "output": "Answer with the numbers"
+  },
+  {
+    "slug": "competitor-spend",
+    "group": "reporting-research",
+    "title": "What competitors spend",
+    "prompt": "How much is our biggest competitor spending on ads, and where?",
+    "output": "Report"
+  },
+  {
+    "slug": "mcp-analyze",
+    "group": "mcp",
+    "title": "Ask Sprites from Claude",
+    "prompt": "In Claude: “Ask Sprites how my Google Ads did last month.”",
+    "output": "Answer with the numbers"
+  },
+  {
+    "slug": "mcp-approve",
+    "group": "mcp",
+    "title": "Approve changes in ChatGPT",
+    "prompt": "In ChatGPT: “Pause every Meta ad set with no conversions this month.”",
+    "output": "Approval card"
+  },
+  {
+    "slug": "mcp-autopilot",
+    "group": "mcp",
+    "title": "Schedule work from chat",
+    "prompt": "In Claude: “Every Monday, check my ads and flag anything off.”",
+    "output": "Running autopilot"
+  }
+]
